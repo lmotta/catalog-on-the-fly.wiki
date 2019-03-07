@@ -26,6 +26,8 @@ Select the catalogs layers in table and "Run".
 
 ## Considerations: ##  
 
+* The catalog layer not need stay visible, it is used to get the source of images, where, are made intersects with geometries of layer with the extend of view of map.
+
 * If catalog layer have the date field, the images will be group by date.
 
 * At present, WEB images are provided only by the TMS server, where the TMS service definition is in an XML file using the [GDAL WMS format](https://www.gdal.org/frmt_wms.html).  

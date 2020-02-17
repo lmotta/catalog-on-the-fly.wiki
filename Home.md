@@ -1,5 +1,5 @@
-<img src="https://github.com/lmotta/catalog-on-the-fly/blob/qgis3/catalogotf.svg" width="80" height="80"/>
-<img src="https://github.com/lmotta/catalog-on-the-fly/blob/qgis3/doc/ibama.svg" hspace="200"/>
+<img src="https://raw.githubusercontent.com/lmotta/qgis_plugins_figures/master/catalogotf.png" width="80" height="80"/>
+<img src="https://github.com/lmotta/qgis_plugins_figures/raw/master/ibama-logo.png" hspace="200"/>
 
 # Catalog On The Fly Plugin  
 
@@ -7,9 +7,7 @@
 
 The ***catalog layer***  is a layer with the polygon geometry and the field that have the ***address of image***(required field). Optionally, the layer can have a field with the date of image.  
 
-The ***address of image*** it is a text field that can have a local address(path of local file) or the address of XML in WEB(http://.../file.xml)  
-
-![alt-text-1](https://github.com/lmotta/catalog-on-the-fly/blob/qgis3/doc/ctf_1.svg "Catalog Layer")
+The ***address of image*** it is a text field that can have a local address(path of local file) or the address of XML in WEB(http://.../file.xml). The XML need be a XML of type [GDAL_WMS](https://gdal.org/drivers/raster/wms.html)  
 
 ## Steps: ##  
 
